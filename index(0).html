@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827"><link rel="manifest" href="manifest.json">
+<title>Ashraf AI Video Studio</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">🎬 <span>Ashraf AI Video Studio</span></div><div class="tag">PERSONAL AI VIDEO STUDIO</div></header>
+<main>
+<section class="hero"><h1>আপনার গল্প, আপনার ভিডিও</h1><p>ছবি ও বাংলা গল্প দিয়ে ভিডিও তৈরির একক ড্যাশবোর্ড</p></section>
+<section class="panel">
+<h2>১. ছবি দিন</h2><label class="upload" for="photo">＋ ছবি নির্বাচন করুন<input id="photo" type="file" accept="image/*"></label>
+<img id="preview" alt="আপনার নির্বাচিত ছবির প্রিভিউ" hidden>
+<h2>২. গল্প ও ডায়লগ লিখুন</h2>
+<textarea id="story" rows="6" placeholder="এখানে গল্প ও চরিত্রের ডায়লগ লিখুন..."></textarea>
+<div class="controls"><label>ভিডিওর দৈর্ঘ্য<select id="duration"><option value="10">১০ সেকেন্ড</option><option value="20">২০ সেকেন্ড</option></select></label>
+<label>ফরম্যাট<select id="ratio"><option>9:16 — Reels / Shorts</option><option>16:9 — Landscape</option></select></label></div>
+<button id="generate">ভিডিও তৈরির অনুরোধ তৈরি করুন</button>
+<p class="notice" id="status">এটি প্রাথমিক ডেমো। AI ভিডিও সার্ভার যুক্ত না থাকায় এখনই ভিডিও রেন্ডার করে না।</p>
+</section>
+<section class="panel"><h2>ভিডিও তৈরির ধাপ</h2><ol><li>ছবি ও গল্প দিন।</li><li>AI সার্ভার সংযুক্ত হলে বাংলা কণ্ঠ, ঠোঁটের নড়াচড়া ও অঙ্গভঙ্গি তৈরি হবে।</li><li>ভিডিও তৈরি হলে এখানে দেখা ও সংরক্ষণ করা যাবে।</li></ol></section>
+<section class="panel"><h2>অ্যাকাউন্ট ও ব্যবহার</h2><p>পরিকল্পিত নিয়ম: সাধারণ অ্যাকাউন্টে প্রথম ২টি ভিডিও ট্রায়াল; এরপর মালিক-নির্ধারিত প্যাকেজ। মালিকের ব্যক্তিগত অ্যাকাউন্ট আলাদা থাকবে।</p><p class="notice">ফ্রি ট্রায়াল, লগইন, পেমেন্ট, ভিডিও কাউন্টার ও অ্যাডমিন নিয়ন্ত্রণ চালু করতে নিরাপদ ব্যাকএন্ড দরকার।</p></section>
+</main>
+<footer>© Ashraf AI Video Studio · Prototype</footer>
+<script src="app.js"></script>
+</body></html>
